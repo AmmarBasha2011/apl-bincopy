@@ -1,0 +1,20 @@
+{
+  "name": "bincopy",
+  "package": "bincopy",
+  "version": "1.0.0",
+  "title": "مكتبة bincopy — مكتبة bincopy للغة APL للغة APL",
+  "description": "مكتبة bincopy للغة APL. كلمات عربية للغة APL تلف حزمة bincopy.",
+  "entry": "bincopy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bincopy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bincopy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bincopy"
+}
